@@ -53,7 +53,7 @@ pub enum BlockValidationError {
     /// EVM error during [EIP-2935] blockhash contract call.
     ///
     /// [EIP-2935]: https://eips.ethereum.org/EIPS/eip-2935
-    #[error("failed to apply blockhash contract call: {message}")]
+    #[error("failed to apply blockhash contract call!!!!!!!!!!!!!!!: {message}")]
     BlockHashContractCall {
         /// The error message.
         message: String,
